@@ -238,6 +238,7 @@ The position of information within the context window affects recall. Models exh
 | 32 | [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) | Sumers et al. | 2023 | ![Badge](https://img.shields.io/badge/-Survey-grey) |
 | 33 | [LongMem: Augmenting LLMs with Long-Term Memory](https://arxiv.org/abs/2306.07174) | Wang et al. | 2023 | ![Badge](https://img.shields.io/badge/-Architecture-teal) |
 | 34 | [Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading](https://arxiv.org/abs/2310.05029) | Chen et al. | 2023 | ![Badge](https://img.shields.io/badge/-Method-blue) |
+| 35 | [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | Wang et al. | 2026 | ![Badge](https://img.shields.io/badge/-Agents-violet) |
 
 ---
 

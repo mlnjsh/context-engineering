@@ -505,6 +505,20 @@ Each paper includes:
 
 ---
 
+### 4.8 Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction
+
+- **Authors:** Yunzhe Wang, Mesut Erhan Unal, Sheng Zhang, Shabnam Ghadar, Peng Tang
+- **Year:** 2026
+- **Link:** [arXiv:2611.10439](https://arxiv.org/abs/2611.10439)
+- **Badge:** ![Agents](https://img.shields.io/badge/-Agents-violet)
+- **Level:** 🟡
+
+**Summary:** Introduces MixUA, a memory system that distills independent user-agent trajectories into lessons and assigns each lesson to a scope (user-agent pair, user, agent, or global) by whom it benefits and what it may disclose. Also introduces CrossLearnBench, which pairs established agent tasks with user preferences and privacy probes.
+
+**Key Insight for Context Engineering:** When several users and agents share a memory, deciding who should see a lesson matters as much as deciding what to store. Scoped memory lets useful experience transfer while keeping private facts out of other contexts.
+
+---
+
 <div align="center">
 
 **[Back to Main Guide](../README.md)**
